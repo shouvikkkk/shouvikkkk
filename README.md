@@ -19,6 +19,7 @@ Building small tools for everyday problems — and contributing fixes to open-so
 
 - 🎯 **[upi-hisaab](https://github.com/shouvikkkk/upi-hisaab)** - turn your bank statement into a plain-language monthly budget
 - 🎬 **[vod-moments](https://github.com/shouvikkkk/vod-moments)** - find the funny moments in a long GTA 6 stream without rewatching it
+-  **[salary-kam-kyun](https://github.com/shouvikkkk/salary-kam-kyun)** - Why is my salary less this month? Compares two payslips and explains every rupee difference in plain words.
 
 **Developer tools**
 
