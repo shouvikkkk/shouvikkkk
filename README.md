@@ -21,6 +21,7 @@ Building small tools for everyday problems — and contributing fixes to open-so
 - 🎬 **[vod-moments](https://github.com/shouvikkkk/vod-moments)** - find the funny moments in a long GTA 6 stream without rewatching it
 -  **[salary-kam-kyun](https://github.com/shouvikkkk/salary-kam-kyun)** - Why is my salary less this month? Compares two payslips and explains every rupee difference in plain words.
 -  📅 **[exam-gap-planner](https://github.com/shouvikkkk/exam-gap-planner)** - turn your board-exam datesheet into a day-by-day revision plan
+ - 📋 **[pf-service-check](https://github.com/shouvikkkk/pf-service-check)** - Check if your PF job dates add up to 10 years of pension service
 
 **Developer tools**
 
