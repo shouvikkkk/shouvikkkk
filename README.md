@@ -22,6 +22,7 @@ Building small tools for everyday problems — and contributing fixes to open-so
 -  **[salary-kam-kyun](https://github.com/shouvikkkk/salary-kam-kyun)** - Why is my salary less this month? Compares two payslips and explains every rupee difference in plain words.
 -  📅 **[exam-gap-planner](https://github.com/shouvikkkk/exam-gap-planner)** - turn your board-exam datesheet into a day-by-day revision plan
  - 📋 **[pf-service-check](https://github.com/shouvikkkk/pf-service-check)** - Check if your PF job dates add up to 10 years of pension service
+ - 💡 **[bijli-bantwara](https://github.com/shouvikkkk/bijli-bantwara)** - split one electricity bill fairly between rooms using sub-meter readings
 
 **Developer tools**
 
