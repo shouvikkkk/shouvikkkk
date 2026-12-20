@@ -23,6 +23,7 @@ Building small tools for everyday problems — and contributing fixes to open-so
 -  📅 **[exam-gap-planner](https://github.com/shouvikkkk/exam-gap-planner)** - turn your board-exam datesheet into a day-by-day revision plan
  - 📋 **[pf-service-check](https://github.com/shouvikkkk/pf-service-check)** - Check if your PF job dates add up to 10 years of pension service
  - 💡 **[bijli-bantwara](https://github.com/shouvikkkk/bijli-bantwara)** - split one electricity bill fairly between rooms using sub-meter readings
+ - 🏥 **[hospital-bill-check](https://github.com/shouvikkkk/hospital-bill-check)** - check your hospital bill line by line before paying, and see how much insurance may cut
 
 **Developer tools**
 
