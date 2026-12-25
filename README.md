@@ -24,6 +24,7 @@ Building small tools for everyday problems — and contributing fixes to open-so
  - 📋 **[pf-service-check](https://github.com/shouvikkkk/pf-service-check)** - Check if your PF job dates add up to 10 years of pension service
  - 💡 **[bijli-bantwara](https://github.com/shouvikkkk/bijli-bantwara)** - split one electricity bill fairly between rooms using sub-meter readings
  - 🏥 **[hospital-bill-check](https://github.com/shouvikkkk/hospital-bill-check)** - check your hospital bill line by line before paying, and see how much insurance may cut
+ - 💊 **[dawai-khatm-kab](https://github.com/shouvikkkk/dawai-khatm-kab)** - count the tablets left in each strip and know the exact date each family medicine runs out
 
 **Developer tools**
 
