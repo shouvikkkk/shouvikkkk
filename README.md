@@ -25,6 +25,7 @@ Building small tools for everyday problems — and contributing fixes to open-so
  - 💡 **[bijli-bantwara](https://github.com/shouvikkkk/bijli-bantwara)** - split one electricity bill fairly between rooms using sub-meter readings
  - 🏥 **[hospital-bill-check](https://github.com/shouvikkkk/hospital-bill-check)** - check your hospital bill line by line before paying, and see how much insurance may cut
  - 💊 **[dawai-khatm-kab](https://github.com/shouvikkkk/dawai-khatm-kab)** - count the tablets left in each strip and know the exact date each family medicine runs out
+- 💳 **[minimum-due-escape](https://github.com/shouvikkkk/minimum-due-escape)** - see what paying only the credit-card minimum due really costs, and the fixed monthly payment that gets you out
 
 **Developer tools**
 
